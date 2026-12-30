@@ -1,0 +1,59 @@
+READ_ME
+This is just a start point of the proect details. The project contains a collection of data in a datasheet for project deployment.
+The project codes are written in seperate HTML, CSS and JS format with a little addition of node.js and python and machine learning packages.
+The project contains details regarding the arrangement and usage of the SMART_MAIL system in your desktop or mobile.
+The project until this extent was well polished and tested for different devices and we declare everything here is developed by our team and no other patent or legal issues will be tolerated.
+
+The structure:
+Batch - 16 LANDA VISHNU (AMDS)
+  --> internship certificates
+      --> 22JR1A05B1 - MAHESH
+      --> 22JR1A05B4 - VISHNU
+      --> 22JR1A05C4 - VAMSI
+      --> 22JR1A05C5 - SAI      
+  --> project completion certificates
+      --> 22JR1A05B1 - MAHESH
+      --> 22JR1A05B4 - VISHNU
+      --> 22JR1A05C4 - VAMSI
+      --> 22JR1A05C5 - SAI    
+  --> publication certificates
+      --> 193
+      --> 193-1
+      --> 193-2
+      --> 193-3
+      --> 193-4      
+  --> Batch-16 Patent document.docx
+  --> Batch-16 presentation.ppt
+  --> codes.zip
+      -->codes
+        -->AI-models
+        -->Mail System (version2)
+        -->Mail System (version1)
+        -->Mail System (version3)
+            -->__pycache__
+            -->email_relevance_model
+                -->dataset
+                -->model
+                -->testmails/mails.txt
+            -->front-end
+        -->SpamDetection
+            -->Dataset
+            -->model
+            -->SpamDetection
+            -->SpamDetectionApp
+            -->24.Email Spam Detection Using Machine Learning.docx
+            -->db.sqlite3
+            -->GA_SCREENS.docx
+            -->manage.py
+            -->run.exe
+            -->test.py
+        -->SpamDetection.zip
+  --> Research paper (AMDS). pdf
+  --> TEAM_LEAD internship document.pdf
+  --> TEAM_LEAD project document.pdf
+
+you run the project by opening run.exe folder using the terminal and also by using the front end from maiol system in the codes.
+This helped in both testing and implementation phases by letting us test the models during development.
+The test documents, mails and datasets that are used for this projects are also stored in the mail system version information.
+each version is an advanced implementation of the same thing but implemented for front-end and back-end use.
+letting us use it for both ease-of-access and for security purposes.
